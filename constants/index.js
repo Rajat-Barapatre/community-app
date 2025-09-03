@@ -1,0 +1,2 @@
+export const supabaseUrl = "https://btsyinqslafayzwxmlfb.supabase.co";
+export const supabaseAnonKey = "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6ImJ0c3lpbnFzbGFmYXl6d3htbGZiIiwicm9sZSI6ImFub24iLCJpYXQiOjE3NTY2MDk1NjgsImV4cCI6MjA3MjE4NTU2OH0.DKTOwXBu2bB3I0RoPmlNd4ikiutLhE25hOESkVcmqIc";
